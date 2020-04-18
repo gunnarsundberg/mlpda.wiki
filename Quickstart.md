@@ -1,5 +1,3 @@
-# Quickstart
-
 In order to run this application you will need to have Docker installed.
 If you don't have Docker installed, you can install it here: https://docs.docker.com/get-docker/
 
