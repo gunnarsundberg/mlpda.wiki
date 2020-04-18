@@ -1,4 +1,3 @@
-# Home
 Welcome to the MLPDA wiki! MLPDA is an open-source application for the assistance of pneumonia diagnostics using machine learning. Check out our quickstart page to get up and running in minutes, or read on for recommendations, then check out detailed usage to get ready for production. For technical details, see documentation for both the frontend and backend of the application. Note: MLPDA is specifically built for medical organizations, and any results obtained should not be considered medical advice.
 
 ## Usage Recommendations
