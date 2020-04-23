@@ -17,6 +17,8 @@ It is perfectly normal to extend the user model to include additional employee d
 
 ### `auth` Endpoint
 
+The `auth` endpoint accepts only `POST` requests. Each request should have a `username` and `password` field with the username and password for the user that is attempting authorization. If successful, the response body will contain a token that must be stored for the duration of the session and used in any calls to the `auth` endpoint.
+
 ### `predict` Endpoint
 
-# Database
+The `predict` endpoint accepts only `POST` requests. Each request should include a field `file` in the request body and the token received from the `auth` endpoint in the authorization header. The response body contains the probability that the patient has pneumonia.
